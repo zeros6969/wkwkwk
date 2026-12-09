@@ -1,0 +1,25 @@
+=== First tweet (EN) — attach mercator-banner-1500x500.png ===
+Mercator ($MERC) is market cartography for Elysium.
+
+Live maps of every liquid Hyperliquid perp, a co-movement projection of the 20 most traded, and a launch-curve simulator for Montra launches. Free for everyone.
+
+Chart the market before you sail it.
+
+mercx.xyz
+
+=== Versi Indonesia ===
+Mercator ($MERC): peta pasar untuk Elysium.
+
+Peta live semua perp likuid di Hyperliquid, proyeksi co-movement 20 aset paling ramai, dan simulator launch curve untuk launch di Montra. Gratis untuk semua.
+
+Petakan pasar sebelum berlayar.
+
+mercx.xyz
+
+=== Reply / tweet launch (isi CA setelah token dibuat di Montra) ===
+$MERC is live on Montra.
+
+CA: 0x...
+Trade: <link Montra>
+
+Always check the contract on mercx.xyz/token. Anyone can launch another token called MERC.
