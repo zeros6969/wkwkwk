@@ -23,3 +23,17 @@ CA: 0x...
 Trade: <link Montra>
 
 Always check the contract on mercx.xyz/token. Anyone can launch another token called MERC.
+
+=== Bio X (maks 160 karakter) ===
+Opsi 1 (154):
+Market cartography for Elysium. Live maps of Hyperliquid perps + a launch-curve simulator. $MERC launching on Montra. Chart the market before you sail it.
+
+Opsi 2 (115):
+Chart the market before you sail it. 🧭
+Market cartography for Elysium · $MERC on Montra · Tools free for everyone.
+
+Opsi ID (134):
+Peta pasar untuk Elysium. Peta live perp Hyperliquid + simulator launch curve. $MERC segera di Montra. Petakan pasar sebelum berlayar.
+
+Location: Elysium
+Website: mercx.xyz
