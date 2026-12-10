@@ -46,13 +46,6 @@ export function SiteFooter() {
           </ul>
         </div>
       </div>
-      <div className="border-t border-line">
-        <p className="mx-auto max-w-[1280px] px-5 py-6 text-xs leading-relaxed text-muted md:px-10">
-          ${site.ticker} is a community token with no promise of profit, revenue share or utility beyond what this site describes. Tokens launched on{" "}
-          {site.launchpad} can lose all of their value. Nothing here is financial advice. Market data comes from Hyperliquid&apos;s public API and can be
-          delayed or unavailable. Only the contract address on the <Link href="/token" className="link-u text-fg">token page</Link> is official.
-        </p>
-      </div>
     </footer>
   );
 }
